@@ -65,17 +65,17 @@ The [Scripts](Scripts) folder contains selected project scripts. They depend on 
 
 ## Third-party assets and licenses
 
-Credits identify the resources used in the level. The project does not grant rights to the underlying third-party assets. Public availability alone does not establish a license for commercial use or redistribution.
+Credits identify the resources used in the level. The project does not grant rights to the underlying third-party assets. Asset names follow the publisher listing when available. Otherwise the table uses project folder names.
 
 | Resource | Contribution | Source and license notes |
 | --- | --- | --- |
 | [Unity Learn – 3D Game Kit](https://assetstore.unity.com/packages/templates/tutorials/3d-game-kit-115747) | Movement, combat, enemies, platforms and temple environment | Unity Technologies. Free listing under the [Standard Unity Asset Store EULA](https://unity.com/legal/as-terms). |
-| [Unity Starter Assets](https://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526) | Third-person Armature model and textures | Unity Technologies. The current listing is free and marked **Non standard EULA**. The license for the imported version has not been independently confirmed. |
+| [Unity Starter Assets](https://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526) | Third-person Armature model and textures | Unity Technologies. The free store listing points to the [Unity Companion License](https://unity.com/legal/licenses/unity-companion-license). The imported version’s original terms were not bundled with the project. |
 | AP | Ring meshes, moon phase symbols and click sound | [爱给网](https://www.aigei.com/about/license), recorded in the project notes. AP is a folder name. The exact item and license are unverified. |
 | FX | Lightning and ring effect meshes | [爱给网](https://www.aigei.com/about/license), recorded in the project notes. FX is a folder name. The exact item and license are unverified. |
-| Magic Effects Lightning Vol. 01 | Lightning strikes, charging and orbiting effects | Project package name. Publisher and license unverified. |
+| Magic Effects Lightning Vol. 01 | Lightning strikes, charging and orbiting effects | Scripts carry © 2013–2014 Luke Light&Magic. No redistribution grant was found in the package. |
 | Rain Storm Effects | Lightning script, thunder and rain audio | Project package name. Publisher and license unverified. |
 | ProximityEffects / RockLightning | Proximity and rock lightning effects | Project folder names. Origin and licensing unverified. |
 | Noto Sans SC | Chinese dialogue and interaction prompts | [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/), as recorded in the bundled OFL.txt. See [the font notice](Notices/NotoSansSC-OFL.txt). |
 
-Screenshots are from my gameplay capture. Third-party models, textures, fonts, sound files and original asset packages are excluded from this repository. No third-party pack is described as purchased without a verifiable purchase record.
+Screenshots are from the project’s gameplay capture. The repository excludes the original asset packs, models, textures, fonts and audio files. For licensing questions, consult the original publishers.
